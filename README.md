@@ -19,12 +19,22 @@ L'image est ensuite envoyée à une ia générative avec un prompt adapté
 
 # Choix de l'IA
 - [Fooocus](https://github.com/lllyasviel/Fooocus?tab=readme-ov-file#colab)  
-    - permet grâce au système "Face Swap" de garder un visage et de l'intégrer dans une image générée.
+    - permet grâce au système "Face Swap" de garder un visage et de l'intégrer dans une image générée. https://github.com/lllyasviel/Fooocus/discussions/2644
     - l'option PyraCanny permet également de garder la position du corps
 
+En partant de la photo prise par un visiteur
 
 ![alt text](images/image.png)
+
+
 
 ![alt text](images/2.png)
 
 ![alt text](images/3125.png)
+
+# lancement de foocus
+- en cliquant sur le bouton Google Collab sur la page de [Fooocus](https://github.com/lllyasviel/Fooocus?tab=readme-ov-file#colab) on peut lancer un serveur Foocus et recupérer l'adresse de ce serveur.
+
+
+# utilisation de l'API Foocus pour envoyer la photo et générer l'image
+- pour connaitre les paramètres à utiliser pour l'envoi d'ne image, on peut s'inspirer de la page Foocus api sur https://github.com/mrhan1993/Fooocus-API?tab=readme-ov-file#run-with-replicate
